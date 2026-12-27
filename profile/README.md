@@ -55,7 +55,8 @@ more rows, the sources, and the cases where you do not need hive.
 | [hive-datahike](https://github.com/hive-agi/hive-datahike) | Storage for the knowledge graph |
 | [propolis](https://github.com/hive-agi/propolis) | Agent protocols (A2A, ACP and more) as a Clojure library |
 
-hive-mcp is AGPL-3.0-or-later. Most addons are MIT. Some addons are closed source and paid;
-they are in the [hive store](https://store.hive-mcp.com). The free stack works without them.
+hive-mcp and several of its libraries are source-available under the MIT + No Capture License 1.1;
+most addons are MIT. Some addons are closed source and paid; they are in the
+[hive store](https://store.hive-mcp.com). The free stack works without them.
 
 [Website](https://hive-mcp.com) · [Documentation](https://github.com/hive-agi/hive-mcp/wiki) · [Issues](https://github.com/hive-agi/hive-mcp/issues)
