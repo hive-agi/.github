@@ -1,0 +1,1450 @@
+{
+  "date" : "2026-12-31",
+  "repositories" : [ {
+    "name" : ".github",
+    "description" : "Public profile page of the hive-agi organization",
+    "uses" : [ ]
+  }, {
+    "name" : "autonomous",
+    "description" : "Make running apps agent-operable over MCP: an in-app registry of tools and resources (Clojure/ClojureScript, re-frame adapter) and a bridge (JVM, babashka, ClojureWasm) with sessions, scopes, leases and a ledger. Demo: https://autonomous.buddhilw.com",
+    "uses" : [ "propolis" ]
+  }, {
+    "name" : "basic-tools-mcp",
+    "description" : "Standalone babashka MCP server wrapping clojure-mcp-light — delimiter repair, nREPL eval, cljfmt formatting as IAddon tools",
+    "uses" : [ "hive-addon", "hive-dsl", "hive-system", "hive-weave" ]
+  }, {
+    "name" : "bb-build",
+    "description" : "lein-new-style scaffolder for hive project build setups",
+    "uses" : [ ]
+  }, {
+    "name" : "bb-db-backup",
+    "description" : "Daily backup scripts for Clojure database backends (Datahike, Datalevin, Chroma) powered by Babashka",
+    "uses" : [ ]
+  }, {
+    "name" : "bb-depsolve",
+    "description" : "Generic monorepo dependency sync, upgrade & reporting for babashka/Clojure",
+    "uses" : [ "hive-dsl", "hive-schemas", "hive-spi", "hive-weave" ]
+  }, {
+    "name" : "bb-mcp",
+    "description" : "Lightweight MCP server in Babashka (~50MB vs ~500MB JVM)",
+    "uses" : [ ]
+  }, {
+    "name" : "cbc-todo-demo",
+    "description" : "A small todo list whose decisions are generated from a specification and proven by a small kernel. Correct by construction, built with hive-domain. Source-available, MIT + No Capture License 1.1",
+    "uses" : [ "hive-ansatz", "hive-domain" ]
+  }, {
+    "name" : "clj-kondo-mcp",
+    "description" : "Standalone MCP server for clj-kondo static analysis (Babashka + JVM)",
+    "uses" : [ "hive-addon" ]
+  }, {
+    "name" : "clj-qdrant",
+    "description" : "Clojure client for Qdrant vector database",
+    "uses" : [ ]
+  }, {
+    "name" : "clojars-buddhilw",
+    "description" : "Clojars group ownership verification for io.github.hive-agi (repo named after Clojars user buddhilw)",
+    "uses" : [ ]
+  }, {
+    "name" : "clojars-hive-agi",
+    "description" : "Clojars group ownership verification for io.github.hive-agi",
+    "uses" : [ ]
+  }, {
+    "name" : "hive-addon",
+    "description" : "Standalone IAddon contract — the addon/plugin abstraction as a leaf lib (DIP-load addons without depending on the host). Clojure/cljc, MIT.",
+    "uses" : [ "hive-dsl", "hive-help", "propolis" ]
+  }, {
+    "name" : "hive-agent",
+    "description" : "The agent loop runtime of hive-mcp: any model provider, headless, with sandboxed tools and per-run transcripts. Source-available, MIT + No Capture License 1.1",
+    "uses" : [ "basic-tools-mcp", "hive-addon", "hive-contracts", "hive-datascript", "hive-di", "hive-dsl", "hive-events", "hive-logic", "hive-providers", "hive-qdrant", "hive-spi", "hive-system", "hive-weave", "propolis" ]
+  }, {
+    "name" : "hive-ansatz",
+    "description" : "Prover-agnostic proof persistence for ansatz kernel environments: export/import/verify snapshots + proving idioms as data (hive-addon)",
+    "uses" : [ "hive-addon", "hive-schemas" ]
+  }, {
+    "name" : "hive-artcraft",
+    "description" : "One hive IAddon exposing every ArtCraft crafting app (photocraft, vectorcraft, lightcraft, designcraft, pdfcraft, filmcraft, effectcraft, studio) under a single artcraft tool.",
+    "uses" : [ "hive-addon", "hive-dsl", "hive-help", "hive-photocraft", "hive-schemas", "hive-vectorcraft" ]
+  }, {
+    "name" : "hive-bambu",
+    "description" : "Bambu Lab IAddon for hive: BambuStudio slicer port (flatpak CLI, typed overrides, compare, export), printer ports behind a required PrintGate (AGPL-3.0-or-later)",
+    "uses" : [ "hive-addon", "hive-dsl", "hive-help", "hive-schemas" ]
+  }, {
+    "name" : "hive-blender",
+    "description" : "Blender IAddon for hive: add-on command catalog, bounded loopback socket transport, CodeGate, STL/GLB export",
+    "uses" : [ "hive-addon", "hive-dsl", "hive-help", "hive-schemas" ]
+  }, {
+    "name" : "hive-build",
+    "description" : "Canonical hive release tasks as a library — bump/jar/deploy for the hive-agi fleet. MIT.",
+    "uses" : [ ]
+  }, {
+    "name" : "hive-cabi",
+    "description" : "Load hive C ABI native programs into IAddons in-process: JVM Panama FFM + Node koffi (MIT)",
+    "uses" : [ "hive-addon", "hive-spi" ]
+  }, {
+    "name" : "hive-cache",
+    "description" : "Caching for Clojure: TTL and LRU, single-flight, event-driven invalidation and a heap-pressure governor behind one protocol. Source-available, MIT + No Capture License 1.1",
+    "uses" : [ "hive-dsl", "hive-events" ]
+  }, {
+    "name" : "hive-carto",
+    "description" : "Code as data for Clojure: an index of a code base as a graph of forms, structural search, and edits one form at a time. An addon of hive-mcp. Source-available, MIT + No Capture License 1.1",
+    "uses" : [ "hive-addon", "hive-cache", "hive-contracts", "hive-cppb", "hive-di", "hive-dsl", "hive-events", "hive-license", "hive-logic", "hive-shape", "hive-spi", "hive-system", "hive-weave" ]
+  }, {
+    "name" : "hive-carto-flow-vim",
+    "description" : "Vim vessel extension of hive.carto-flow: the Carto Flow timeline in a Vim buffer over Vim JSON channels",
+    "uses" : [ "hive-addon", "hive-carto-flow", "hive-dsl", "hive-events", "hive-vessel" ]
+  }, {
+    "name" : "hive-chess",
+    "description" : "A language model that talks about chess without making the chess up: a UCI engine calculates, a rules core checks, the model explains, on a live Nibbler board. MCP tool, Clojure.",
+    "uses" : [ "hive-addon", "hive-dsl", "propolis" ]
+  }, {
+    "name" : "hive-chroma",
+    "description" : "Chroma vector database backend for hive-mcp, mounted as an IAddon (IMemoryStore + IVectorCollectionStore)",
+    "uses" : [ "hive-addon", "hive-dsl", "hive-spi", "hive-weave" ]
+  }, {
+    "name" : "hive-claude",
+    "description" : "Emacs Lisp bridge for hive-mcp via cljel — EPL-2.0",
+    "uses" : [ "hive-addon", "hive-dsl", "hive-spi" ]
+  }, {
+    "name" : "hive-cljs",
+    "description" : "ClojureScript development as a hive IAddon: shadow-cljs build status, cljs-eval, Playwright e2e scenarios and build→e2e watching",
+    "uses" : [ "hive-addon", "hive-di", "hive-dsl", "hive-events", "hive-schemas", "hive-weave" ]
+  }, {
+    "name" : "hive-compose",
+    "description" : "docker compose profiles as a hive IAddon: start on demand, reap when idle",
+    "uses" : [ "hive-addon", "hive-di", "hive-dsl", "hive-system" ]
+  }, {
+    "name" : "hive-connectors",
+    "description" : "Protocol-based adapters for external service integrations with hive-mcp. First connector: Slack.",
+    "uses" : [ "hive-addon", "hive-system" ]
+  }, {
+    "name" : "hive-contracts",
+    "description" : "The contracts between hive components: cljc ports and Malli schemas for roles, agents, workflows, storage and events, each with a Noop implementation. Source-available, MIT + No Capture License 1.1",
+    "uses" : [ "hive-dsl", "hive-spi" ]
+  }, {
+    "name" : "hive-cppb",
+    "description" : "CPPB pattern macros (Collect → Promote → Pipeline → Boundary) for stratified data-enrichment workflows with railway-oriented Result threading",
+    "uses" : [ "hive-dsl" ]
+  }, {
+    "name" : "hive-datahike",
+    "description" : "Datahike (temporal Datalog) implementation of the hive KG storage SPI (hive-spi.kg.protocol/IKGStore + ITemporalKGStore). Host-injected config; no hive-mcp dependency.",
+    "uses" : [ "hive-dsl", "hive-spi", "hive-weave" ]
+  }, {
+    "name" : "hive-datalevin",
+    "description" : "Datalevin (LMDB) implementation of the hive KG storage SPI (hive-spi.kg.protocol/IKGStore). Host-injected schema; no hive-mcp dependency.",
+    "uses" : [ "hive-dsl", "hive-spi" ]
+  }, {
+    "name" : "hive-datascript",
+    "description" : "DataScript (in-memory) implementation of the hive-spi swarm store ports: ISwarmRegistry, IClaimStore, ICriticalOps, ICoordination, ISwarmDb.",
+    "uses" : [ "hive-di", "hive-dsl", "hive-spi" ]
+  }, {
+    "name" : "hive-deepseek",
+    "description" : "DeepSeek Harness (dsh) as a hive vessel: hive-vessel ops rendered in dsh's sidebar, notices and file viewer",
+    "uses" : [ "hive-addon", "hive-spi", "hive-vessel" ]
+  }, {
+    "name" : "hive-di",
+    "description" : "Declarative, typed, ADT-backed config resolution for Clojure",
+    "uses" : [ "hive-dsl" ]
+  }, {
+    "name" : "hive-dirge",
+    "description" : "Hive side of the dirge integration: portable IAddons that dirge loads under clojurust (cljrs), plus the hive.dirge.host vessel target. Clojure/cljc, MIT.",
+    "uses" : [ "hive-addon", "hive-dsl", "hive-olympus", "hive-vessel", "propolis" ]
+  }, {
+    "name" : "hive-domain",
+    "description" : "State the rules of your domain once, in a .proto file or in Clojure. Check them, prove safety, model-check liveness, and generate code that keeps them: Go, TypeScript, Elm, Python, Clojure. Correct by construction. Source-available, MIT + No Capture License 1.1",
+    "uses" : [ "hive-dsl", "hive-spi" ]
+  }, {
+    "name" : "hive-dsl",
+    "description" : "Result ADT + DSL macros for railway-oriented error handling in Clojure",
+    "uses" : [ ]
+  }, {
+    "name" : "hive-dvergr",
+    "description" : "hive-dvergr — hive ecosystem library",
+    "uses" : [ "hive-addon", "hive-dsl", "hive-schemas", "hive-spi" ]
+  }, {
+    "name" : "hive-elm",
+    "description" : "Elm build watcher as a hive IAddon",
+    "uses" : [ "hive-addon", "hive-dsl" ]
+  }, {
+    "name" : "hive-emacs",
+    "description" : "Emacs vessel addon for hive-mcp — IEditor, daemon management, CIDER/Magit/Projectile/Olympus integration",
+    "uses" : [ "hive-addon", "hive-di", "hive-dsl", "hive-notify", "hive-schemas", "hive-spi", "hive-vessel", "hive-weave" ]
+  }, {
+    "name" : "hive-emacs-hagent",
+    "description" : "Headed agent chat backends for Emacs (openclaude + claude agent CLI) — written in cljel",
+    "uses" : [ "hive-dsl" ]
+  }, {
+    "name" : "hive-event-protocols",
+    "description" : "Transport-agnostic protocol FSM library — TCP, HTTP/1-2-3, TLS, WebSocket state machines built on hive-events",
+    "uses" : [ "hive-dsl", "hive-events" ]
+  }, {
+    "name" : "hive-events",
+    "description" : "Async event system for Clojure - re-frame patterns for JVM",
+    "uses" : [ "hive-dsl" ]
+  }, {
+    "name" : "hive-events-protocols",
+    "description" : "Event protocol definitions for hive ecosystem — transport-agnostic event shapes (stomp, http1, nats, ws)",
+    "uses" : [ "hive-dsl", "hive-events" ]
+  }, {
+    "name" : "hive-fosfora",
+    "description" : "Fosfora as a hive addon: live-code a running Fosfora over its web-remote WebSocket (MCP tool + REPL namespace)",
+    "uses" : [ "hive-addon", "hive-dsl" ]
+  }, {
+    "name" : "hive-fressian",
+    "description" : "Composable Fressian codec: handler-domain registry + envelope format, packaged as a library-kind hive-addon",
+    "uses" : [ "hive-addon", "hive-schemas" ]
+  }, {
+    "name" : "hive-gimp",
+    "description" : "GIMP 3 as a hive addon: JVM socket client plus a native plug-in in Clojure on clojurust",
+    "uses" : [ "hive-addon", "hive-di", "hive-dsl", "hive-help", "hive-schemas", "hive-spi" ]
+  }, {
+    "name" : "hive-guard",
+    "description" : "One guard engine for AI agent tool calls, with projections for Codex, Kimi, OpenCode, Antigravity and dirge. Rules are data. Source-available, MIT + No Capture License 1.1",
+    "uses" : [ "hive-addon", "hive-spi" ]
+  }, {
+    "name" : "hive-help",
+    "description" : "Shared Clojure helpers for actionable Hive error and help messages (ELM-style)",
+    "uses" : [ ]
+  }, {
+    "name" : "hive-hot",
+    "description" : "Hot-reload module for Clojure - figwheel/shadow-cljs for backend",
+    "uses" : [ "hive-events", "hive-help" ]
+  }, {
+    "name" : "hive-html",
+    "description" : "An HTML page as text, headings, links and metadata. JDK only.",
+    "uses" : [ "hive-dsl" ]
+  }, {
+    "name" : "hive-ingest-kit",
+    "description" : "Shared helpers for hive-spi.ingest corpus providers: body->document, parse-profile rules, plaintext and RFC parsers.",
+    "uses" : [ "hive-dsl", "hive-html", "hive-spi" ]
+  }, {
+    "name" : "hive-ingestor-rfc",
+    "description" : "The IETF RFC series as a hive ingestion source, from a local rsync mirror, over hive-spi.ingest.",
+    "uses" : [ "hive-addon", "hive-dsl", "hive-html", "hive-ingest-kit", "hive-spi" ]
+  }, {
+    "name" : "hive-ingestor-web",
+    "description" : "Recursive web crawl as a hive ingestion source, over hive-spi.ingest.",
+    "uses" : [ "hive-addon", "hive-dsl", "hive-html", "hive-ingest-kit", "hive-spi" ]
+  }, {
+    "name" : "hive-kdenlive",
+    "description" : "Kdenlive and MLT as a hive addon: headless timeline editing, melt rendering, scripting-fork HTTP, and a clojurust libmlt bridge",
+    "uses" : [ "hive-addon", "hive-help" ]
+  }, {
+    "name" : "hive-knowledge",
+    "description" : "The knowledge layer of hive-mcp: patterns across memories, when to show which memory, and the guard over agent tool calls. Source-available, MIT + No Capture License 1.1",
+    "uses" : [ "hive-addon", "hive-cache", "hive-contracts", "hive-cppb", "hive-di", "hive-dsl", "hive-events", "hive-guard", "hive-help", "hive-shape", "hive-spi", "hive-system", "hive-ttracking", "hive-weave" ]
+  }, {
+    "name" : "hive-license",
+    "description" : "Offline Ed25519 licence verification and license-locked sealing — the mechanism layer. MIT.",
+    "uses" : [ "hive-spi" ]
+  }, {
+    "name" : "hive-logic",
+    "description" : "Datalog reasoning for Clojure: rules as data on core.logic, a fixpoint that computes the provenance of every derived fact, late-bound Datascript, Datalevin and Datahike stores. Source-available, MIT + No Capture License 1.1",
+    "uses" : [ "hive-spi" ]
+  }, {
+    "name" : "hive-mcp",
+    "description" : "MCP server for hive-framework development. A memory and agentic coordination solution.",
+    "uses" : [ "hive-addon", "hive-di", "hive-dsl", "hive-events", "hive-help", "hive-hot", "hive-schemas", "hive-spi", "hive-system", "hive-ttracking", "hive-weave", "propolis" ]
+  }, {
+    "name" : "hive-mcp-cli",
+    "description" : "Bonzai CLI for automated hive-mcp setup and verification",
+    "uses" : [ ]
+  }, {
+    "name" : "hive-milvus",
+    "description" : "Milvus vector database addon for hive-mcp (IMemoryStore + IAddon)",
+    "uses" : [ "hive-addon", "hive-cppb", "hive-di", "hive-dsl", "hive-help", "hive-spi", "hive-ttracking", "hive-weave", "milvus-clj" ]
+  }, {
+    "name" : "hive-notify",
+    "description" : "Notification backends and fan-out for the hive fleet (desktop, sound, cli, widget)",
+    "uses" : [ "hive-dsl", "hive-spi" ]
+  }, {
+    "name" : "hive-olympus",
+    "description" : "Vessel-agnostic Olympus core: one canonical agent grid, projected into every hive-vessel harness as panels",
+    "uses" : [ "hive-addon", "hive-spi", "hive-vessel" ]
+  }, {
+    "name" : "hive-olympus-deepseek",
+    "description" : "Olympus in the DeepSeek Harness: a manifest-only hive-olympus harness brick over hive.deepseek",
+    "uses" : [ "hive-olympus" ]
+  }, {
+    "name" : "hive-olympus-emacs",
+    "description" : "Olympus in Emacs: a manifest-only hive-olympus harness brick, elisp through hive.emacs's eval port",
+    "uses" : [ "hive-olympus", "hive-vessel" ]
+  }, {
+    "name" : "hive-olympus-universe",
+    "description" : "Olympus on the hive-universe canvas: a manifest-only hive-olympus harness brick, one utterance per tab",
+    "uses" : [ "hive-olympus" ]
+  }, {
+    "name" : "hive-olympus-vim",
+    "description" : "Olympus in Vim: a manifest-only hive-olympus harness brick over hive.vim",
+    "uses" : [ "hive-olympus" ]
+  }, {
+    "name" : "hive-olympus-vscode",
+    "description" : "Olympus in VS Code: a manifest-only hive-olympus harness brick over hive.vscode's vessel target",
+    "uses" : [ "hive-olympus" ]
+  }, {
+    "name" : "hive-opencode",
+    "description" : "Terminal bridge for OpenCode in the hive ecosystem — spawn/manage OpenCode sessions with hive-mcp wired in",
+    "uses" : [ ]
+  }, {
+    "name" : "hive-overarch",
+    "description" : "Architecture-as-data for the hive ecosystem: C4 model snapshots derived from code + monorepo facts, rendered via Overarch",
+    "uses" : [ "hive-addon", "hive-dsl", "hive-system", "hive-weave" ]
+  }, {
+    "name" : "hive-photocraft",
+    "description" : "PhotoCraft IAddon for hive: command catalog, portable control codec, authenticated loopback control transport, C ABI",
+    "uses" : [ "hive-addon", "hive-dsl", "hive-help", "hive-schemas" ]
+  }, {
+    "name" : "hive-providers",
+    "description" : "Portable OAuth and OpenAI-compatible provider plumbing for Clojure dialects (cljc, MIT)",
+    "uses" : [ "hive-dsl" ]
+  }, {
+    "name" : "hive-proximum",
+    "description" : "Temporal/bitemporal memory store for hive ecosystem (Datahike-backed IMemoryStore + IAddon)",
+    "uses" : [ "hive-addon", "hive-di", "hive-dsl", "hive-events", "hive-spi" ]
+  }, {
+    "name" : "hive-qdrant",
+    "description" : "Qdrant vector store backend for hive ecosystem",
+    "uses" : [ "clj-qdrant", "hive-addon", "hive-di", "hive-dsl", "hive-spi" ]
+  }, {
+    "name" : "hive-recife",
+    "description" : "A Clojure adapter over recife (TLA+/TLC) that normalizes a model-check run into a uniform ModelCheckResult with classified safety/liveness counterexample traces.",
+    "uses" : [ "hive-spi" ]
+  }, {
+    "name" : "hive-repl",
+    "description" : "Vessel-agnostic nREPL pool as a hive IAddon: warm JVMs shared by agents, one session each, with vitals and a feed",
+    "uses" : [ "hive-addon", "hive-dsl", "hive-spi", "hive-vessel" ]
+  }, {
+    "name" : "hive-repl-olympus",
+    "description" : "hive-repl lens for Olympus: an agent's REPL sessions, JVMs and recent evals when it is focused",
+    "uses" : [ "hive-olympus", "hive-repl" ]
+  }, {
+    "name" : "hive-rss",
+    "description" : "RSS and Atom feeds as a hive addon: an in-addon scheduler polls feeds N times a day into hive memory or hive-ingestor",
+    "uses" : [ "hive-addon", "hive-dsl", "hive-spi" ]
+  }, {
+    "name" : "hive-schemas",
+    "description" : "malli schema-driven test synthesis: property, mutation, contract, and differential (CIC-kernel) verification from a single schema",
+    "uses" : [ "hive-spi" ]
+  }, {
+    "name" : "hive-shape",
+    "description" : "Clojure source as data: parse, navigate, edit and render forms with rewrite-clj, keeping comments and layout. Source-available, MIT + No Capture License 1.1",
+    "uses" : [ "hive-addon", "hive-dsl", "hive-weave" ]
+  }, {
+    "name" : "hive-shape-bash",
+    "description" : "Shell as data: a pure Clojure parser for POSIX sh and bash, and an analysis of what a command runs, reads, writes and leaves in the background. Source-available, MIT + No Capture License 1.1",
+    "uses" : [ "hive-addon", "hive-shape" ]
+  }, {
+    "name" : "hive-shape-dart",
+    "description" : "Dart as data: a form vocabulary, value objects and edits verified by dart format, for hive-shape. Source-available, MIT + No Capture License 1.1",
+    "uses" : [ "hive-addon", "hive-shape" ]
+  }, {
+    "name" : "hive-shape-elm",
+    "description" : "Elm as data: a form vocabulary, value objects and an elm-format-verified renderer for hive-shape. Source-available, MIT + No Capture License 1.1",
+    "uses" : [ "hive-addon", "hive-shape" ]
+  }, {
+    "name" : "hive-shape-go",
+    "description" : "Go as data: a form vocabulary, value objects and a gofmt-verified renderer for hive-shape. Source-available, MIT + No Capture License 1.1",
+    "uses" : [ "hive-addon", "hive-shape" ]
+  }, {
+    "name" : "hive-shape-js",
+    "description" : "JavaScript and TypeScript as data: two language tiers for hive-shape. Source-available, MIT + No Capture License 1.1",
+    "uses" : [ "hive-addon", "hive-shape" ]
+  }, {
+    "name" : "hive-shape-python",
+    "description" : "Python as data: a form vocabulary and value objects for hive-shape. Source-available, MIT + No Capture License 1.1",
+    "uses" : [ "hive-addon", "hive-shape" ]
+  }, {
+    "name" : "hive-shape-rust",
+    "description" : "Rust as data: a form vocabulary, value objects and a rustfmt-verified renderer for hive-shape. Source-available, MIT + No Capture License 1.1",
+    "uses" : [ "hive-addon", "hive-shape" ]
+  }, {
+    "name" : "hive-shape-zig",
+    "description" : "Zig as data: a form vocabulary, value objects and a zig-fmt-verified renderer for hive-shape. Source-available, MIT + No Capture License 1.1",
+    "uses" : [ "hive-addon", "hive-shape" ]
+  }, {
+    "name" : "hive-spi",
+    "description" : "hive-spi — malli schema levers (registry, derive, gen, typed) for the hive ecosystem",
+    "uses" : [ "hive-dsl" ]
+  }, {
+    "name" : "hive-system",
+    "description" : "IPathQuery, IShell, IFilesystem protocols for hive ecosystem",
+    "uses" : [ "hive-dsl", "hive-events", "hive-spi", "hive-weave" ]
+  }, {
+    "name" : "hive-test",
+    "description" : "Property-based testing library + Kaocha MCP adapter for the hive ecosystem",
+    "uses" : [ ]
+  }, {
+    "name" : "hive-tmux",
+    "description" : "tmux vessel addon for hive-mcp — spawn Claude CLI lings in tmux panes",
+    "uses" : [ "hive-addon", "hive-di", "hive-dsl", "hive-events", "hive-system", "hive-vessel" ]
+  }, {
+    "name" : "hive-ttracking",
+    "description" : "Time-tracking / benchmark / trace library for hive ecosystem. OCP-friendly call wrapping with spans, budgets, bench harness, protocol auto-instrumentation. Composes with hive-weave/hive-event/hive-dsl/hive-test.",
+    "uses" : [ "hive-addon", "hive-dsl", "hive-events", "hive-weave" ]
+  }, {
+    "name" : "hive-vectorcraft",
+    "description" : "hive IAddon for VectorCraft: extracted command catalog, portable control codec, live control-channel transport and a JSON C ABI over the headless engine",
+    "uses" : [ "hive-addon", "hive-dsl", "hive-help", "hive-schemas" ]
+  }, {
+    "name" : "hive-vessel",
+    "description" : "Vessel action contract for hive: addons emit ops, plain-data translators lower them to :ui/* primitives and per-vessel dialects (:elisp, :vim-channel, :json, :text), injected executors run them",
+    "uses" : [ "hive-dsl", "hive-spi" ]
+  }, {
+    "name" : "hive-vim",
+    "description" : "Vim vessel addon for hive: executes hive-vessel :vim-channel ops over Vim's JSON channel, plus a hive-spi editor port for :vim",
+    "uses" : [ "hive-addon", "hive-dsl", "hive-spi", "hive-vessel" ]
+  }, {
+    "name" : "hive-vscode",
+    "description" : "VS Code as a hive vessel: hive-vessel :json ops as notifications, panels, files and terminals",
+    "uses" : [ "hive-addon", "hive-spi", "hive-vessel" ]
+  }, {
+    "name" : "hive-weave",
+    "description" : "Bounded, timed, safe execution primitives for Clojure — gate, bounded-pmap, deref-safe, timed-interceptor",
+    "uses" : [ "hive-dsl" ]
+  }, {
+    "name" : "hive-web-search",
+    "description" : "IAddon that fills basic-tools-mcp's web search port: merged providers, DuckDuckGo via libpython-clj",
+    "uses" : [ "basic-tools-mcp", "hive-addon", "hive-dsl" ]
+  }, {
+    "name" : "hive-workflows",
+    "description" : "Workflows as data for hive-mcp: a small algebra, a goal planner, and an engine whose steps can be teams of agents. Source-available, MIT + No Capture License 1.1",
+    "uses" : [ "hive-addon", "hive-contracts", "hive-di", "hive-dsl", "hive-events", "hive-spi" ]
+  }, {
+    "name" : "hive-yggdrasil-storage",
+    "description" : "Yggdrasil-backed versioned storage adapters (Datahike, Datalevin, Proximum) for the hive ecosystem — snapshot/branch/merge under a shared HLC. Domain-agnostic, hive-mcp-free. MIT.",
+    "uses" : [ "hive-dsl" ]
+  }, {
+    "name" : "lsp-mcp",
+    "description" : "Clojure LSP analysis MCP server — standalone babashka or JVM addon for hive-mcp",
+    "uses" : [ "hive-addon", "hive-di", "hive-dsl", "hive-help", "hive-system", "hive-weave" ]
+  }, {
+    "name" : "milvus-clj",
+    "description" : "Clojure client for Milvus vector database",
+    "uses" : [ "hive-di" ]
+  }, {
+    "name" : "modex-bb",
+    "description" : "Babashka-compatible MCP server framework — tool DSL, stdio JSON-RPC, protocol definitions",
+    "uses" : [ "propolis" ]
+  }, {
+    "name" : "murmuration",
+    "description" : "Incremental testing. Test only what changes.",
+    "uses" : [ ]
+  }, {
+    "name" : "olympus-web-ui",
+    "description" : "Graph-based web UI for hive-mcp swarm visualization. Built with ClojureScript, re-frame, and re-frame-flow.",
+    "uses" : [ ]
+  }, {
+    "name" : "propolis",
+    "description" : "Clojure kernel for agentic protocol standards (A2A, ACP and more): pure cljc ports, lifecycle tables and conformance ids, plus codecs over the official SDKs. Source-available, MIT + No Capture License 1.1",
+    "uses" : [ ]
+  }, {
+    "name" : "scc-mcp",
+    "description" : "Standalone MCP server for scc code metrics",
+    "uses" : [ "hive-addon" ]
+  } ],
+  "addons" : [ {
+    "id" : "autonomous",
+    "repo" : "autonomous",
+    "public" : true,
+    "summary" : "Operate running apps built with the autonomous library: list and call their tools, read their state, attach a session to one instance (tab or process), lease an instance for exclusive writes, and read the journal and ledger of what every agent and the human did (tool `autonomous`).",
+    "maturity" : "experimental",
+    "needs" : [ ],
+    "offers" : [ "health-reporting", "tools" ],
+    "opens" : [ ]
+  }, {
+    "id" : "basic-tools.mcp",
+    "repo" : "basic-tools-mcp",
+    "public" : true,
+    "summary" : "Clojure dev tools — delimiter repair, nREPL eval, cljfmt formatting (powered by clojure-mcp-light)",
+    "maturity" : "stable",
+    "needs" : [ ],
+    "offers" : [ "tools" ],
+    "opens" : [ ]
+  }, {
+    "id" : "clj-kondo.mcp",
+    "repo" : "clj-kondo-mcp",
+    "public" : true,
+    "summary" : "clj-kondo static analysis and linting — deterministic L1 structural layer",
+    "maturity" : "stable",
+    "needs" : [ ],
+    "offers" : [ "tools" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive-assay",
+    "repo" : "hive-assay",
+    "public" : false,
+    "summary" : "Experiments over agent runs: state the success condition as data, sweep the factors you suspect, and answer \"did that prompt actually help\" with an interval instead of an impression.",
+    "maturity" : "beta",
+    "needs" : [ ],
+    "offers" : [ "assay/evaluation", "assay/popper", "health-reporting", "tools", "workflow-method" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive-candidate",
+    "repo" : "hive-candidate",
+    "public" : false,
+    "summary" : "Proof-carrying candidate search: seal, reproject and verify a change in an isolated overlay before anything is applied to the real world.",
+    "maturity" : "beta",
+    "needs" : [ ],
+    "offers" : [ ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive-carto-flow",
+    "repo" : "hive-carto-flow",
+    "public" : false,
+    "summary" : "Carto's operations as a timeline: every structural edit observed, presented and replayable in an editor vessel.",
+    "maturity" : "beta",
+    "needs" : [ "hive-carto" ],
+    "offers" : [ "carto-flow", "health-reporting", "operation-observer", "operation-presenter" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive-carto-flow-deepseek",
+    "repo" : "hive-carto-flow-deepseek",
+    "public" : false,
+    "summary" : "Presents Carto Flow operations in a DeepSeek Harness sidebar.",
+    "maturity" : "experimental",
+    "needs" : [ "hive-carto-flow" ],
+    "offers" : [ "carto-flow-presenter", "health-reporting" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive-carto-flow-emacs",
+    "repo" : "hive-carto-flow-emacs",
+    "public" : false,
+    "summary" : "Presents the Carto Flow timeline in an Emacs buffer.",
+    "maturity" : "experimental",
+    "needs" : [ "hive-carto-flow" ],
+    "offers" : [ "carto-flow-presenter", "health-reporting" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive-carto-flow-nvim",
+    "repo" : "hive-carto-flow-nvim",
+    "public" : false,
+    "summary" : "Presents the Carto Flow timeline in a Neovim buffer over localhost msgpack-rpc.",
+    "maturity" : "experimental",
+    "needs" : [ "hive-carto-flow" ],
+    "offers" : [ "carto-flow-presenter", "health-reporting" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive-carto-flow-olympus",
+    "repo" : "hive-carto-flow-olympus",
+    "public" : false,
+    "summary" : "Shows the Carto operations an agent ran inside an Olympus lens.",
+    "maturity" : "experimental",
+    "needs" : [ "hive-carto-flow" ],
+    "offers" : [ "health-reporting", "olympus-lens" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive-carto-flow-tmux",
+    "repo" : "hive-carto-flow-tmux",
+    "public" : false,
+    "summary" : "Presents Carto Flow operation frames in a tmux window.",
+    "maturity" : "experimental",
+    "needs" : [ "hive-carto-flow" ],
+    "offers" : [ "carto-flow-presenter", "health-reporting" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive-carto-flow-vscode",
+    "repo" : "hive-carto-flow-vscode",
+    "public" : false,
+    "summary" : "Presents Carto Flow operation frames in VS Code through the hive-vessel bridge.",
+    "maturity" : "experimental",
+    "needs" : [ "hive-carto-flow" ],
+    "offers" : [ "carto-flow-presenter", "health-reporting" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive-ccbench",
+    "repo" : "hive-ccbench",
+    "public" : false,
+    "summary" : "Measures context compression in agent trials using hive-assay experiments.",
+    "maturity" : "experimental",
+    "needs" : [ ],
+    "offers" : [ ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive-claw",
+    "repo" : "hive-claw",
+    "public" : false,
+    "summary" : "Connect Hive to configured IronClaw and OpenClaw agents, with OpenClaw Kubernetes management.",
+    "maturity" : "experimental",
+    "needs" : [ ],
+    "offers" : [ "claw-agents", "claw-configuration", "health-reporting", "tools" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive-crawl",
+    "repo" : "hive-crawl",
+    "public" : false,
+    "summary" : "Documentation crawling for agents: dump a page, follow its links, search a whole docs site without leaving the tool surface.",
+    "maturity" : "experimental",
+    "needs" : [ ],
+    "offers" : [ "tools" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive-creator",
+    "repo" : "hive-creator",
+    "public" : false,
+    "summary" : "Produces finished media and platform copy from recipes, taste profiles and formats.",
+    "maturity" : "experimental",
+    "needs" : [ ],
+    "offers" : [ "health-reporting", "tools" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive-eca",
+    "repo" : "hive-eca",
+    "public" : false,
+    "summary" : "Editor-Code-Assistant as a port: spawns the eca server and exposes its session, tools, events and editor surfaces to the host.",
+    "maturity" : "experimental",
+    "needs" : [ ],
+    "offers" : [ "editor", "health-reporting", "tools" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive-git",
+    "repo" : "hive-git",
+    "public" : false,
+    "summary" : "Scans and reaps branch and worktree debris behind an IGit port.",
+    "maturity" : "experimental",
+    "needs" : [ ],
+    "offers" : [ "git-belt-reap" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive-guard-shapes",
+    "repo" : "hive-guard-shapes",
+    "public" : false,
+    "summary" : "Shell-shape predicates for the hive guard: rules match the parsed command, so quoting and sh -c nesting do not evade them.",
+    "maturity" : "experimental",
+    "needs" : [ ],
+    "offers" : [ "health-reporting" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive-ingestor",
+    "repo" : "hive-ingestor",
+    "public" : false,
+    "summary" : "Documents become memory: PDF, Markdown and DOCX chunked, summarized, embedded and cross-connected, in the same store your agents already query.",
+    "maturity" : "stable",
+    "needs" : [ ],
+    "offers" : [ "tools" ],
+    "opens" : [ {
+      "capability" : "sources",
+      "summary" : "A corpus the ingestor can pull documents from: its transport and its response shape."
+    }, {
+      "capability" : "parser-rules",
+      "summary" : "A response shape claimed before the built-in parser chain sees it."
+    } ]
+  }, {
+    "id" : "hive-k8s",
+    "repo" : "hive-k8s",
+    "public" : false,
+    "summary" : "Measures running Kubernetes targets with local tunnels and channel-stratified probes.",
+    "maturity" : "beta",
+    "needs" : [ ],
+    "offers" : [ "cluster", "health-reporting", "tools" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive-model-scout",
+    "repo" : "hive-model-scout",
+    "public" : false,
+    "summary" : "Benchmarks private model candidates by role and plans updates to Hive's model defaults.",
+    "maturity" : "experimental",
+    "needs" : [ ],
+    "offers" : [ ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive-native",
+    "repo" : "hive-native",
+    "public" : false,
+    "summary" : "Builds and audits opacity-gated native kernels for JVM-free Clojure runtimes.",
+    "maturity" : "experimental",
+    "needs" : [ ],
+    "offers" : [ ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive-observability",
+    "repo" : "hive-observability",
+    "public" : false,
+    "summary" : "Read-only queries for Prometheus, Loki, Grafana and Alertmanager.",
+    "maturity" : "experimental",
+    "needs" : [ ],
+    "offers" : [ "health-reporting", "observability", "read-only", "tools" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive-prompt",
+    "repo" : "hive-prompt",
+    "public" : false,
+    "summary" : "Applied prompting techniques as a composite addon, with citations, evidence and token cost per technique.",
+    "maturity" : "experimental",
+    "needs" : [ ],
+    "offers" : [ "health-reporting", "prompt-techniques", "prompts", "tools" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive-publisher",
+    "repo" : "hive-publisher",
+    "public" : false,
+    "summary" : "Plans and publishes posts, videos, profile updates and ad campaigns to multiple platforms.",
+    "maturity" : "experimental",
+    "needs" : [ ],
+    "offers" : [ "health-reporting", "tools" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive-self-steer",
+    "repo" : "hive-self-steer",
+    "public" : false,
+    "summary" : "The coordinator's self-steer cycle: sense context-token pressure and act on it before the window does.",
+    "maturity" : "dormant",
+    "needs" : [ ],
+    "offers" : [ "health-reporting", "tools" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive-universe",
+    "repo" : "hive-universe",
+    "public" : false,
+    "summary" : "A self-hosting nREPL world for agentic inhabitants — boot it, spawn into it, and talk to what lives there.",
+    "maturity" : "beta",
+    "needs" : [ ],
+    "offers" : [ "health-reporting", "tools", "universe/engine" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive-vtranslate",
+    "repo" : "hive-vtranslate",
+    "public" : false,
+    "summary" : "Video into the knowledge graph: durable transcription and localization jobs that hand their timed transcript to the ingestor and stream results as they land.",
+    "maturity" : "experimental",
+    "needs" : [ "hive-ingestor" ],
+    "offers" : [ "sources", "timed-transcript-provenance", "tools", "video-localization", "video-transcription" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.a2a",
+    "repo" : "propolis",
+    "public" : true,
+    "summary" : "Serves hive agents over the A2A v1 JSON-RPC standard through the official a2a-java SDK: a message becomes a hive run, its turns stream back as artifacts.",
+    "maturity" : "experimental",
+    "needs" : [ ],
+    "offers" : [ "health-reporting", "tools" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.acceptance-replay-preview",
+    "repo" : "autonomous",
+    "public" : true,
+    "summary" : "Preview tool for planning acceptance workflows, running synthetic or host-configured cases, and replaying a supplied or host-archived receipt.",
+    "maturity" : "experimental",
+    "needs" : [ ],
+    "offers" : [ "health-reporting", "tools" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.agent",
+    "repo" : "hive-agent",
+    "public" : true,
+    "summary" : "Agent loop, tools, and context building for hive-mcp. Contributes the :hive-agent and :openrouter headless backend keys to hive-mcp.agent.ling.headless-registry via init.clj's TransparentAgenticLoop registration.",
+    "maturity" : "stable",
+    "needs" : [ "hive.knowledge" ],
+    "offers" : [ "headless-backend", "tools" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.ansatz",
+    "repo" : "hive-ansatz",
+    "public" : true,
+    "summary" : "Prover-agnostic proof persistence (export/import/verify kernel decl snapshots) and proving idioms as data.",
+    "maturity" : "beta",
+    "needs" : [ ],
+    "offers" : [ "ansatz/proof-persistence", "health-reporting", "tools" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.artcraft",
+    "repo" : "hive-artcraft",
+    "public" : true,
+    "summary" : "ArtCraft Crafting Apps (PhotoCraft, VectorCraft, ...) under one `artcraft` tool; per-app modules are data, transports are resolved per app.",
+    "maturity" : "experimental",
+    "needs" : [ ],
+    "offers" : [ "health-reporting", "tools" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.bambu",
+    "repo" : "hive-bambu",
+    "public" : true,
+    "summary" : "Portable BambuStudio slicing and Bambu printer command vocabulary; stub transport in wave one.",
+    "maturity" : "experimental",
+    "needs" : [ ],
+    "offers" : [ "health-reporting", "tools" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.blender",
+    "repo" : "hive-blender",
+    "public" : true,
+    "summary" : "Blender add-on base commands via guarded loopback socket",
+    "maturity" : "experimental",
+    "needs" : [ ],
+    "offers" : [ "health-reporting", "tools" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.cabi",
+    "repo" : "hive-cabi",
+    "public" : true,
+    "summary" : "JVM native hive-cabi/v1 loader",
+    "maturity" : "experimental",
+    "needs" : [ ],
+    "offers" : [ "native/loader" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.carto",
+    "repo" : "hive-carto",
+    "public" : true,
+    "summary" : "Cartography + Artisan — structural code-as-data editing & navigation (carto tool + code-tool carto subdomain), sourced from hive-carto",
+    "maturity" : "stable",
+    "needs" : [ "hive.knowledge" ],
+    "offers" : [ "health-reporting", "schema", "tools" ],
+    "opens" : [ {
+      "capability" : "type-dialects",
+      "summary" : "A type notation carto can read: how a contract, schema or annotation is spelled in some dialect."
+    }, {
+      "capability" : "detectors",
+      "summary" : "A code smell carto can look for, run by key and reported as rows beside the built-in detectors."
+    } ]
+  }, {
+    "id" : "hive.carto-flow.vim",
+    "repo" : "hive-carto-flow-vim",
+    "public" : true,
+    "summary" : "Vim vessel extension of hive.carto-flow: a localhost Vim JSON-channel server that presents the Carto Flow timeline in a Vim buffer",
+    "maturity" : "experimental",
+    "needs" : [ "hive.carto-flow" ],
+    "offers" : [ "carto-flow-presenter", "health-reporting" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.chess",
+    "repo" : "hive-chess",
+    "public" : true,
+    "summary" : "Chess on a UCI engine, with Nibbler as the board: one tool whose commands analyse, describe, check, annotate and show a position while the model explains it.",
+    "maturity" : "experimental",
+    "needs" : [ ],
+    "offers" : [ "health-reporting", "tools" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.chroma",
+    "repo" : "hive-chroma",
+    "public" : true,
+    "summary" : "Chroma vector database backend: IMemoryStore + IVectorCollectionStore over clojure-chroma-client.",
+    "maturity" : "stable",
+    "needs" : [ ],
+    "offers" : [ "health-reporting", "memory-store", "vector-search" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.claude",
+    "repo" : "hive-claude",
+    "public" : true,
+    "summary" : "Claude Code provider: :claude-process headless backend. Vessel-neutral; editor terminals are contributed by vessels.",
+    "maturity" : "beta",
+    "needs" : [ ],
+    "offers" : [ "headless", "health-reporting" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.cljs",
+    "repo" : "hive-cljs",
+    "public" : true,
+    "summary" : "ClojureScript development — shadow-cljs build status, cljs-eval, Playwright e2e scenarios and build→e2e watching (code-tool `cljs` subdomain), driven by a project hive-cljs.edn manifest",
+    "maturity" : "stable",
+    "needs" : [ ],
+    "offers" : [ "health-reporting", "schema", "tools" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.compose",
+    "repo" : "hive-compose",
+    "public" : true,
+    "summary" : "docker compose profiles for local development: named sets of services (compose files, native compose profiles, a service subset) brought up, switched and torn down in one call. Switching keeps services the next profile shares; an idle reaper stops profiles untouched past their TTL, so no stack keeps loading the machine in the background (tool `compose`).",
+    "maturity" : "experimental",
+    "needs" : [ ],
+    "offers" : [ "compose", "health-reporting", "tools" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.connectors",
+    "repo" : "hive-connectors",
+    "public" : true,
+    "summary" : "External channels for the hive. Ships the daily digest: merged hive-agi pull requests, hive-store releases and RSS items, posted to Slack once a day with a Markdown copy for community channels.",
+    "maturity" : "experimental",
+    "needs" : [ ],
+    "offers" : [ "health-reporting", "tools" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.deepseek",
+    "repo" : "hive-deepseek",
+    "public" : true,
+    "summary" : "DeepSeek Harness (dsh) as a hive vessel: hive-vessel :json ops pushed to the dsh-hive-vessel browser plugin over a loopback SSE bridge",
+    "maturity" : "experimental",
+    "needs" : [ ],
+    "offers" : [ "health-reporting", "vessel" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.dirge",
+    "repo" : "hive-dirge",
+    "public" : true,
+    "summary" : "hive inside dirge: automatic catchup at session start and wrap at exit, /hive catchup, wrap, kanban, memory, swarm and shout commands, hive memory search and kanban tools, over dirge's MCP connection to the configured hive server.",
+    "maturity" : "experimental",
+    "needs" : [ ],
+    "offers" : [ "dirge/commands", "dirge/hooks", "dirge/lenses", "dirge/panels", "health-reporting", "tools" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.dirge.economy",
+    "repo" : "hive-dirge",
+    "public" : true,
+    "summary" : "Context economy for dirge: every tool result is kept under a short content handle, in memory and in .dirge/economy/<session>.edn, and the context_retrieve tool fetches it back, whole or by range. On compaction it answers with a structured REFERENCE-ONLY digest that cites the folded results by handle.",
+    "maturity" : "experimental",
+    "needs" : [ ],
+    "offers" : [ "context/economy", "dirge/hooks", "health-reporting", "tools" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.dirge.host",
+    "repo" : "hive-dirge",
+    "public" : true,
+    "summary" : "dirge vessel: serves hive-vessel :json natives to dirge over a loopback, token-gated SSE bridge (discovery file $XDG_RUNTIME_DIR/hive-vessel/dirge.json) and routes dirge key replies to hive.olympus",
+    "maturity" : "experimental",
+    "needs" : [ ],
+    "offers" : [ "health-reporting", "vessel" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.dirge.ling",
+    "repo" : "hive-dirge",
+    "public" : true,
+    "summary" : "dirge as a hive ling: each headless :dirge ling is a `dirge --acp` subprocess driven over ACP (hive-dirge.ling.acp). Registers the :dirge backend with the host's headless registry at initialize!, resolved at runtime; the binary is $DIRGE_BIN, else dirge on PATH.",
+    "maturity" : "experimental",
+    "needs" : [ ],
+    "offers" : [ "headless-backend", "health-reporting" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.dirge.probe",
+    "repo" : "hive-dirge",
+    "public" : true,
+    "summary" : "Probe IAddon for the dirge integration: portable .cljc that loads under clojurust (cljrs) and JVM Clojure.",
+    "maturity" : "experimental",
+    "needs" : [ ],
+    "offers" : [ "dirge/hooks", "dirge/panels", "health-reporting", "tools" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.dvergr",
+    "repo" : "hive-dvergr",
+    "public" : true,
+    "summary" : "Experimental dvergr runtime and Datahike evidence adapter for Hive agents",
+    "maturity" : "experimental",
+    "needs" : [ ],
+    "offers" : [ "agent-runtime", "datahike", "health-reporting", "tools" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.elm",
+    "repo" : "hive-elm",
+    "public" : true,
+    "summary" : "Elm build watching: runs `elm make --report=json`, and shouts each new compiler failure and each recovery on the hivemind so the model hears of a broken build without asking.",
+    "maturity" : "experimental",
+    "needs" : [ ],
+    "offers" : [ "health-reporting", "schema", "tools" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.emacs",
+    "repo" : "hive-emacs",
+    "public" : true,
+    "summary" : "Host-neutral Emacs editor/vessel, daemon management, and tools",
+    "maturity" : "stable",
+    "needs" : [ ],
+    "offers" : [ "editor", "health-reporting", "mcp-bridge", "terminal", "tools", "vessel" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.fosfora",
+    "repo" : "hive-fosfora",
+    "public" : true,
+    "summary" : "Fosfora live control over its web-remote WebSocket: read state and audio, set params, load effects and presets, fire triggers, feed the binding bus.",
+    "maturity" : "experimental",
+    "needs" : [ ],
+    "offers" : [ "health-reporting", "tools" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.fressian",
+    "repo" : "hive-fressian",
+    "public" : true,
+    "summary" : "Generic Fressian envelope codec with an OCP handler-domain registry.",
+    "maturity" : "beta",
+    "needs" : [ ],
+    "offers" : [ "health-reporting", "serialization/fressian" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.gimp",
+    "repo" : "hive-gimp",
+    "public" : true,
+    "summary" : "GIMP 3 image editing over the plug-in socket: a catalog of GIMP commands behind six tools (gimp, gimp_exec, gimp_catalog, gimp_pixel, gimp_doctor, gimp_lifecycle).",
+    "maturity" : "beta",
+    "needs" : [ ],
+    "offers" : [ "health-reporting", "tools" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.guard",
+    "repo" : "hive-knowledge",
+    "public" : true,
+    "summary" : "The hive guard: judges tool calls against the guard rules projected from axioms, through the decide seam and the guard MCP tool.",
+    "maturity" : "stable",
+    "needs" : [ "hive.knowledge" ],
+    "offers" : [ "health-reporting", "tools" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.guard.projections",
+    "repo" : "hive-guard",
+    "public" : true,
+    "summary" : "Vendor guard projections — IGuardProjection for :codex, :kimi and :opencode. Published under the guard-projection hook namespace; the hive.guard addon sweeps and adopts them.",
+    "maturity" : "experimental",
+    "needs" : [ ],
+    "offers" : [ "health-reporting" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.ingestor-web",
+    "repo" : "hive-ingestor-web",
+    "public" : true,
+    "summary" : "Recursive web crawl as an ingestion source — reach an article and the pages it links, then ingest each with structure intact",
+    "maturity" : "experimental",
+    "needs" : [ "hive.ingestor" ],
+    "offers" : [ "sources" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.ingestor.rfc",
+    "repo" : "hive-ingestor-rfc",
+    "public" : true,
+    "summary" : "RFC-series corpus for hive ingestion: local rsync-mirror ISource registered through the hive-spi.ingest source registry",
+    "maturity" : "experimental",
+    "needs" : [ "hive.ingestor" ],
+    "offers" : [ "sources" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.kdenlive",
+    "repo" : "hive-kdenlive",
+    "public" : true,
+    "summary" : "Kdenlive / MLT video editing: portable MLT document core, headless melt rendering, HTTP transport to the Kdenlive scripting fork driven by a route catalog. Tools: kdenlive_render, kdenlive_call, kdenlive_routes, kdenlive_ping, kdenlive_inspect_project.",
+    "maturity" : "experimental",
+    "needs" : [ ],
+    "offers" : [ "health-reporting", "tools" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.knowledge",
+    "repo" : "hive-knowledge",
+    "public" : true,
+    "summary" : "Autopoietic ML layer for knowledge graph intelligence",
+    "maturity" : "stable",
+    "needs" : [ ],
+    "offers" : [ "health-reporting", "schema", "tools" ],
+    "opens" : [ {
+      "capability" : "guard-projections",
+      "summary" : "How one harness projects a guard: a host joins the guard set by registering, never by editing a dispatch form."
+    }, {
+      "capability" : "activation-rules",
+      "summary" : "A rule deciding when memory activates, installed with its own id and cooldown."
+    } ]
+  }, {
+    "id" : "hive.knowledge.cljel",
+    "repo" : "hive-carto",
+    "public" : true,
+    "summary" : "cljel semantic-edge analyzer: owns the ICljelAnalysisSource carto scans consult; health reports whether the clojure-elisp analyzer bridge is on the classpath.",
+    "maturity" : "stable",
+    "needs" : [ ],
+    "offers" : [ "cartography", "health-reporting" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.knowledge.render",
+    "repo" : "hive-carto",
+    "public" : true,
+    "summary" : "Hiccup render parser: emits :renders edges during carto scans; lifecycle and health for the active parser.",
+    "maturity" : "stable",
+    "needs" : [ ],
+    "offers" : [ "cartography", "health-reporting" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.milvus",
+    "repo" : "hive-milvus",
+    "public" : true,
+    "summary" : "Milvus vector database backend for IMemoryStore",
+    "maturity" : "stable",
+    "needs" : [ ],
+    "offers" : [ "health-reporting", "vector-search" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.olympus",
+    "repo" : "hive-olympus",
+    "public" : true,
+    "summary" : "Olympus core: the live agent roster laid out on one canonical grid and published as hive-vessel panels (one per tab) to every registered harness presenter",
+    "maturity" : "experimental",
+    "needs" : [ ],
+    "offers" : [ "health-reporting", "olympus", "presenter-seat" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.olympus.deepseek",
+    "repo" : "hive-olympus-deepseek",
+    "public" : true,
+    "summary" : "Olympus in the DeepSeek Harness: the hive.olympus grid delivered as dsh Hive sidebar panels through hive.deepseek",
+    "maturity" : "experimental",
+    "needs" : [ "hive.deepseek", "hive.olympus" ],
+    "offers" : [ "health-reporting", "olympus-presenter" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.olympus.dirge",
+    "repo" : "hive-dirge",
+    "public" : true,
+    "summary" : "Olympus in dirge: the hive.olympus grid delivered as dirge external panels, through hive.dirge.host's :vessel/dispatch!",
+    "maturity" : "experimental",
+    "needs" : [ "hive.dirge.host", "hive.olympus" ],
+    "offers" : [ "health-reporting", "olympus-presenter" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.olympus.emacs",
+    "repo" : "hive-olympus-emacs",
+    "public" : true,
+    "summary" : "Olympus in Emacs: the hive.olympus grid delivered as one *hive:olympus/tab-N* buffer per tab, lowered to elisp by hive-vessel and evaluated through hive.emacs's eval port",
+    "maturity" : "experimental",
+    "needs" : [ "hive.emacs", "hive.olympus" ],
+    "offers" : [ "health-reporting", "olympus-presenter" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.olympus.emacs.input",
+    "repo" : "hive-olympus-emacs",
+    "public" : true,
+    "summary" : "Type to an agent from Emacs: the key s in *hive:olympus/flow* asks for a line in the minibuffer and sends it to the followed agent through hive.olympus's :olympus/say!, over hive-vessel's :ui/prompt",
+    "maturity" : "experimental",
+    "needs" : [ "hive.emacs", "hive.olympus" ],
+    "offers" : [ "health-reporting", "olympus-input" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.olympus.universe",
+    "repo" : "hive-olympus-universe",
+    "public" : true,
+    "summary" : "Olympus on the universe canvas: the hive.olympus grid posted as one utterance per tab, lowered to :text by hive-vessel onto hive.universe's :vessel/target",
+    "maturity" : "experimental",
+    "needs" : [ "hive.olympus", "hive.universe" ],
+    "offers" : [ "health-reporting", "olympus-presenter" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.olympus.vim",
+    "repo" : "hive-olympus-vim",
+    "public" : true,
+    "summary" : "Olympus in Vim: the hive.olympus grid delivered as Vim panel buffers (one per tab) through hive.vim",
+    "maturity" : "experimental",
+    "needs" : [ "hive.olympus", "hive.vim" ],
+    "offers" : [ "health-reporting", "olympus-presenter" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.olympus.vscode",
+    "repo" : "hive-olympus-vscode",
+    "public" : true,
+    "summary" : "Olympus in VS Code: the hive.olympus grid delivered as VS Code webview panels, lowered through hive-vessel onto hive.vscode's :vessel/target",
+    "maturity" : "experimental",
+    "needs" : [ "hive.olympus", "hive.vscode" ],
+    "offers" : [ "health-reporting", "olympus-presenter" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.overarch",
+    "repo" : "hive-overarch",
+    "public" : true,
+    "summary" : "Overarch C4 architecture-as-data — KG-derived snapshots, view rendering, bounded-context persona projection",
+    "maturity" : "beta",
+    "needs" : [ ],
+    "offers" : [ "tools" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.photocraft",
+    "repo" : "hive-photocraft",
+    "public" : true,
+    "summary" : "PhotoCraft image editing command catalog and portable control codec; transport is injected.",
+    "maturity" : "experimental",
+    "needs" : [ ],
+    "offers" : [ "health-reporting", "tools" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.proximum",
+    "repo" : "hive-proximum",
+    "public" : true,
+    "summary" : "Proximum temporal/bitemporal memory backend (stub — awaiting backend impl)",
+    "maturity" : "experimental",
+    "needs" : [ ],
+    "offers" : [ "health-reporting", "memory-store" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.qdrant",
+    "repo" : "hive-qdrant",
+    "public" : true,
+    "summary" : "Qdrant vector DB backend for :carto IMemoryStore slot (cartography snippets).",
+    "maturity" : "stable",
+    "needs" : [ ],
+    "offers" : [ "cartography", "health-reporting", "vector-search" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.qdrant.kanban",
+    "repo" : "hive-qdrant",
+    "public" : true,
+    "summary" : "Qdrant vector DB backend for :kanban IMemoryStore slot (kanban tasks — decouples from milvus hot path).",
+    "maturity" : "stable",
+    "needs" : [ ],
+    "offers" : [ "health-reporting", "vector-search" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.repl",
+    "repo" : "hive-repl",
+    "public" : true,
+    "summary" : "Warm nREPLs with no editor: one JVM per worktree, one nREPL session per agent, with vitals, telemetry and a feed.",
+    "maturity" : "experimental",
+    "needs" : [ ],
+    "offers" : [ "health-reporting", "nrepl-pool", "schema", "tools" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.repl.olympus",
+    "repo" : "hive-repl-olympus",
+    "public" : true,
+    "summary" : "hive-repl inside Olympus: focusing an agent shows its REPL sessions, their JVMs and its recent evals",
+    "maturity" : "experimental",
+    "needs" : [ "hive.olympus", "hive.repl" ],
+    "offers" : [ "health-reporting", "olympus-lens" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.rss",
+    "repo" : "hive-rss",
+    "public" : true,
+    "summary" : "RSS and Atom feeds: an rss ingestion source, and a scheduler inside the addon that polls subscribed feeds N times a day and files new items into hive memory.",
+    "maturity" : "experimental",
+    "needs" : [ ],
+    "offers" : [ "health-reporting", "sources", "tools" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.shape",
+    "repo" : "hive-shape",
+    "public" : true,
+    "summary" : "Structural code substrate (rewrite-clj parse/AST/CST edits, file-ops, ns-editing, recipes) plus the foreign language-tier registry every non-Clojure tier registers into, sourced from hive-shape",
+    "maturity" : "beta",
+    "needs" : [ ],
+    "offers" : [ "health-reporting", "shape/lang-tiers", "shape/substrate" ],
+    "opens" : [ {
+      "capability" : "shape/lang-tier",
+      "summary" : "One non-Clojure language tier: how hive-shape parses, renders, edits, verifies and (optionally) indexes source in a language it does not itself implement."
+    } ]
+  }, {
+    "id" : "hive.shape.bash",
+    "repo" : "hive-shape-bash",
+    "public" : true,
+    "summary" : "The shell (sh/bash) language tier: functions and the script body as forms, source/. imports, calls and external programs as edges, registered into hive-shape's tier registry, sourced from hive-shape-bash",
+    "maturity" : "experimental",
+    "needs" : [ "hive.shape" ],
+    "offers" : [ "health-reporting", "shape/lang-tier" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.shape.contracts",
+    "repo" : "hive-spi",
+    "public" : true,
+    "summary" : "The language-tier registry: where a tier library registers a language and a host looks it up",
+    "maturity" : "experimental",
+    "needs" : [ ],
+    "offers" : [ "health-reporting", "shape/lang-tiers" ],
+    "opens" : [ {
+      "capability" : "shape/lang-tier",
+      "summary" : "One language tier: how a host parses, renders, edits, verifies and optionally indexes source in that language."
+    } ]
+  }, {
+    "id" : "hive.shape.dart",
+    "repo" : "hive-shape-dart",
+    "public" : true,
+    "summary" : "The Dart language tier: package:analyzer's syntax tree, a declaration vocabulary derived from the analyzer's own AST interfaces, malli value objects and dart-format-verified edits, registered into hive-shape's tier registry, sourced from hive-shape-dart",
+    "maturity" : "experimental",
+    "needs" : [ "hive.shape" ],
+    "offers" : [ "health-reporting", "shape/lang-tier" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.shape.elm",
+    "repo" : "hive-shape-elm",
+    "public" : true,
+    "summary" : "The Elm language tier: a form vocabulary derived from stil4m/elm-syntax's own type declarations, malli value objects and an elm-format-verified renderer, registered into hive-shape's tier registry, sourced from hive-shape-elm",
+    "maturity" : "experimental",
+    "needs" : [ "hive.shape" ],
+    "offers" : [ "health-reporting", "shape/lang-tier" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.shape.go",
+    "repo" : "hive-shape-go",
+    "public" : true,
+    "summary" : "The Go language tier: form vocabulary, malli value objects and a gofmt-verified renderer, registered into hive-shape's tier registry, sourced from hive-shape-go",
+    "maturity" : "beta",
+    "needs" : [ "hive.shape" ],
+    "offers" : [ "health-reporting", "shape/lang-tier" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.shape.js",
+    "repo" : "hive-shape-js",
+    "public" : true,
+    "summary" : "The JavaScript and TypeScript language tiers: the TypeScript compiler API behind a node helper, one IAddon registering :javascript (js, mjs, cjs, jsx) and :typescript (ts, mts, cts, tsx) into hive-shape's tier registry, parser as oracle, sourced from hive-shape-js",
+    "maturity" : "experimental",
+    "needs" : [ "hive.shape" ],
+    "offers" : [ "health-reporting", "shape/lang-tier" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.shape.python",
+    "repo" : "hive-shape-python",
+    "public" : true,
+    "summary" : "The Python language tier: a form vocabulary derived by reflection over CPython's own `ast` module, malli value objects, and a renderer verified against CPython's parser, registered into hive-shape's tier registry, sourced from hive-shape-python",
+    "maturity" : "experimental",
+    "needs" : [ "hive.shape" ],
+    "offers" : [ "health-reporting", "shape/lang-tier" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.shape.rust",
+    "repo" : "hive-shape-rust",
+    "public" : true,
+    "summary" : "The Rust language tier: a form vocabulary derived from syn's own type definitions, malli value objects and a rustfmt-verified renderer, registered into hive-shape's tier registry, sourced from hive-shape-rust",
+    "maturity" : "experimental",
+    "needs" : [ "hive.shape" ],
+    "offers" : [ "health-reporting", "shape/lang-tier" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.shape.zig",
+    "repo" : "hive-shape-zig",
+    "public" : true,
+    "summary" : "The Zig language tier: a form vocabulary derived from std.zig.Ast, malli value objects and a `zig fmt`-verified renderer, registered into hive-shape's tier registry, sourced from hive-shape-zig",
+    "maturity" : "experimental",
+    "needs" : [ "hive.shape" ],
+    "offers" : [ "health-reporting", "shape/lang-tier" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.tmux",
+    "repo" : "hive-tmux",
+    "public" : true,
+    "summary" : "tmux terminal backend via libtmux Python interop, plus `swarm tmux panes|compact|job`: Claude Code panes as data and compaction that re-seeds and restores the /goal",
+    "maturity" : "stable",
+    "needs" : [ ],
+    "offers" : [ "health-reporting", "schema", "terminal", "tools", "vessel" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.ttracking",
+    "repo" : "hive-ttracking",
+    "public" : true,
+    "summary" : "Time-tracking, budgets, spans, bench and protocol instrumentation (Wave-1 skeleton — see PLAN.md)",
+    "maturity" : "beta",
+    "needs" : [ ],
+    "offers" : [ "bench", "budget-enforcement", "protocol-instrumentation", "span-sink", "tracking" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.vectorcraft",
+    "repo" : "hive-vectorcraft",
+    "public" : true,
+    "summary" : "VectorCraft command catalog and portable control request builder",
+    "maturity" : "experimental",
+    "needs" : [ ],
+    "offers" : [ "health-reporting", "tools" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.vim",
+    "repo" : "hive-vim",
+    "public" : true,
+    "summary" : "Vim vessel: HVCP v1 over Vim's JSON channel, :vim editor port, :vim terminal backend and `vim` tool",
+    "maturity" : "experimental",
+    "needs" : [ ],
+    "offers" : [ "editor", "health-reporting", "terminal", "tools", "vessel" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.vscode",
+    "repo" : "hive-vscode",
+    "public" : true,
+    "summary" : "VS Code vessel: serves hive-vessel :json natives to the hive-vscode extension over a loopback SSE bridge",
+    "maturity" : "experimental",
+    "needs" : [ ],
+    "offers" : [ "health-reporting", "vessel" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.web-search",
+    "repo" : "hive-web-search",
+    "public" : true,
+    "summary" : "Composite web search: fills basic-tools-mcp's IWebSearcher port with a searcher that asks every registered provider in parallel (DuckDuckGo HTML over curl_cffi, ddgs backends, and any addon registered under :web-search.provider/<id>), de-duplicates by URL, ranks by agreement, and reports per result which providers returned it.",
+    "maturity" : "experimental",
+    "needs" : [ ],
+    "offers" : [ "health-reporting" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.workflows.belt",
+    "repo" : "hive-workflows",
+    "public" : true,
+    "summary" : "Two-tier belt: cheap agentic lings work kanban cards in parallel, one git worktree per card, dispatched through the :method/ling-wave strategy; tier 1 re-verifies, reviews, merges or rejects. Contributes `workflow belt run|status|runs|queue|approve|reject|rerun`.",
+    "maturity" : "experimental",
+    "needs" : [ ],
+    "offers" : [ "workflow-belt" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.workflows.engine",
+    "repo" : "hive-workflows",
+    "public" : true,
+    "summary" : "Installs the CombinatorWorkflowEngine into the host's active-engine slot. OPT-IN: off unless config.edn [:workflows :engine] is :combinator or HIVE_WORKFLOW_ENGINE=combinator. Restores the displaced engine on shutdown.",
+    "maturity" : "experimental",
+    "needs" : [ ],
+    "offers" : [ "workflow-engine" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.workflows.goal",
+    "repo" : "hive-workflows",
+    "public" : true,
+    "summary" : "Contributes swarm goal-plan/goal-run/goal-schema — goal-directed workflow synthesis + execution against live agents — into the hive-mcp swarm tool via contribute-commands! (zero core edit)",
+    "maturity" : "beta",
+    "needs" : [ ],
+    "offers" : [ "workflow-goal" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.workflows.progress",
+    "repo" : "hive-workflows",
+    "public" : true,
+    "summary" : "Wires hive-spi.workflow.progress to the hive-mcp WebSocket + taps subagent transcripts",
+    "maturity" : "beta",
+    "needs" : [ ],
+    "offers" : [ "progress" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.workflows.resources",
+    "repo" : "hive-workflows",
+    "public" : true,
+    "summary" : "Projects stored workflow ASTs and live verbs as read-only MCP resources",
+    "maturity" : "experimental",
+    "needs" : [ ],
+    "offers" : [ "resources" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.workflows.saa",
+    "repo" : "hive-workflows",
+    "public" : true,
+    "summary" : "Contributes the SAA plan-store (type=plan memory + plan-to-kanban) and the :forge dispatch mode (plan_id-scoped forge survey, then strike) through saa hooks over the host :tools/invoke port",
+    "maturity" : "beta",
+    "needs" : [ ],
+    "offers" : [ "saa-act" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.workflows.strategy",
+    "repo" : "hive-workflows",
+    "public" : true,
+    "summary" : "Contributes :method dispatch strategies (dag-wave/saa/forge-belt) + the :method/:default-method plan fields to the hive-mcp strategy + plan-field registries",
+    "maturity" : "beta",
+    "needs" : [ ],
+    "offers" : [ "workflow-method" ],
+    "opens" : [ ]
+  }, {
+    "id" : "hive.workflows.team",
+    "repo" : "hive-workflows",
+    "public" : true,
+    "summary" : "Persona teams that deliberate and vote: each persona gathers its own memory and corpus lens, rounds of independent then informed ballots run as ling-wave members until the votes settle, the tally becomes a decision memory. Optional System One decision model (Jev-compatible, e.g. Rizzo Flow) types the votes or runs a straw poll. Contributes `workflow team deliberate|poll|status|teams|personas|persona-add|team-add`.",
+    "maturity" : "experimental",
+    "needs" : [ ],
+    "offers" : [ "workflow-team" ],
+    "opens" : [ ]
+  }, {
+    "id" : "lsp.mcp",
+    "repo" : "lsp-mcp",
+    "public" : true,
+    "summary" : "Clojure LSP analysis and KG sync — deterministic L1 structural layer",
+    "maturity" : "stable",
+    "needs" : [ ],
+    "offers" : [ "tools" ],
+    "opens" : [ ]
+  }, {
+    "id" : "scc.mcp",
+    "repo" : "scc-mcp",
+    "public" : true,
+    "summary" : "scc code metrics — LOC, complexity, language breakdown, hotspot analysis",
+    "maturity" : "stable",
+    "needs" : [ ],
+    "offers" : [ "tools" ],
+    "opens" : [ ]
+  }, {
+    "id" : "vterm-mcp",
+    "repo" : "vterm-mcp",
+    "public" : false,
+    "summary" : "A terminal backend on Emacs vterm buffers: spawn, dispatch, watch and kill a ling where you can see it.",
+    "maturity" : "dormant",
+    "needs" : [ ],
+    "offers" : [ "terminal" ],
+    "opens" : [ ]
+  } ]
+}
