@@ -333,6 +333,10 @@
     "description" : "Shell as data: a pure Clojure parser for POSIX sh and bash, and an analysis of what a command runs, reads, writes and leaves in the background. Source-available, MIT + No Capture License 1.1",
     "uses" : [ "hive-addon", "hive-shape" ]
   }, {
+    "name" : "hive-shape-crystal",
+    "description" : "Crystal as data: a language tier for hive-shape, read by Crystal's own parser and verified by crystal tool format. Source-available, MIT + No Capture License 1.1",
+    "uses" : [ ]
+  }, {
     "name" : "hive-shape-dart",
     "description" : "Dart as data: a form vocabulary, value objects and edits verified by dart format, for hive-shape. Source-available, MIT + No Capture License 1.1",
     "uses" : [ "hive-addon", "hive-shape" ]
@@ -1230,6 +1234,15 @@
       "capability" : "shape/lang-tier",
       "summary" : "One language tier: how a host parses, renders, edits, verifies and optionally indexes source in that language."
     } ]
+  }, {
+    "id" : "hive.shape.crystal",
+    "repo" : "hive-shape-crystal",
+    "public" : true,
+    "summary" : "The Crystal language tier",
+    "maturity" : "experimental",
+    "needs" : [ ],
+    "offers" : [ "health-reporting", "shape/lang-tier" ],
+    "opens" : [ ]
   }, {
     "id" : "hive.shape.dart",
     "repo" : "hive-shape-dart",
