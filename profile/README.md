@@ -54,7 +54,7 @@ more rows, the sources, and the cases where you do not need hive.
 | [hive-agent](https://github.com/hive-agi/hive-agent) | The loop that runs an agent on any model provider, with sandboxed tools |
 | [hive-workflows](https://github.com/hive-agi/hive-workflows) | Workflows as data: a goal planner, and steps that can be teams of agents |
 | [hive-guard](https://github.com/hive-agi/hive-guard) | One rule engine for agent tool calls, for Codex, Kimi, OpenCode and more |
-| [hive-shape](https://github.com/hive-agi/hive-shape) | Source code as data: Clojure, and a tier each for [Bash](https://github.com/hive-agi/hive-shape-bash), [Dart](https://github.com/hive-agi/hive-shape-dart), [Elm](https://github.com/hive-agi/hive-shape-elm), [Go](https://github.com/hive-agi/hive-shape-go), [JavaScript and TypeScript](https://github.com/hive-agi/hive-shape-js), [Python](https://github.com/hive-agi/hive-shape-python), [Rust](https://github.com/hive-agi/hive-shape-rust) and [Zig](https://github.com/hive-agi/hive-shape-zig) |
+| [hive-shape](https://github.com/hive-agi/hive-shape) | Source code as data: Clojure, and a tier each for [Bash](https://github.com/hive-agi/hive-shape-bash), [Crystal](https://github.com/hive-agi/hive-shape-crystal), [Dart](https://github.com/hive-agi/hive-shape-dart), [Elm](https://github.com/hive-agi/hive-shape-elm), [Go](https://github.com/hive-agi/hive-shape-go), [JavaScript and TypeScript](https://github.com/hive-agi/hive-shape-js), [Python](https://github.com/hive-agi/hive-shape-python), [Rust](https://github.com/hive-agi/hive-shape-rust) and [Zig](https://github.com/hive-agi/hive-shape-zig) |
 | [hive-logic](https://github.com/hive-agi/hive-logic), [hive-cache](https://github.com/hive-agi/hive-cache), [hive-contracts](https://github.com/hive-agi/hive-contracts) | Datalog that keeps the origin of every fact, caching, and the contracts between the parts |
 | [hive-addon](https://github.com/hive-agi/hive-addon) | The contract for writing your own addon |
 | [hive-claude](https://github.com/hive-agi/hive-claude) | Claude Code as an agent backend |
@@ -77,7 +77,7 @@ graph LR
   hive-mcp --> hive-olympus
   hive-knowledge --> hive-carto
   hive-knowledge --> hive-agent
-  hive-shape --> tiers["8 language tiers"]
+  hive-shape --> tiers["9 language tiers"]
   hive-olympus --> panels["panels for Emacs, Vim, VS Code and more"]
 ```
 
